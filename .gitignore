@@ -1,0 +1,11 @@
+node_modules/
+dist/
+release/
+.env
+.env.local
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+backups/
+
+.env.admin
